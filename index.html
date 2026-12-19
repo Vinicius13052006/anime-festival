@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime Festival BH 2026 – 61ª Edição | 22 Anos</title>
+  <meta name="description" content="Anime Festival BH 2026 – 61ª edição, 22 anos. 24 de outubro de 2026, das 12h às 18h, no Minascentro – Belo Horizonte/MG.">
+  <meta name="theme-color" content="#0a1a3f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra de anúncios (letreiro) -->
+  <div class="topbar" aria-label="Avisos">
+    <div class="topbar__track">
+      <span>★ 24 DE OUTUBRO DE 2026</span>
+      <span>★ 12 ÀS 18 HORAS</span>
+      <span>★ MINASCENTRO – BELO HORIZONTE / MG</span>
+      <span>★ NÃO HAVERÁ EVENTO NO DOMINGO!</span>
+      <span>★ INGRESSOS À VENDA NA AFLOJA</span>
+      <span>★ 61ª EDIÇÃO – 22 ANOS DE ANIME FESTIVAL</span>
+    </div>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Anime Festival BH – início">
+        <span class="logo__mark">AF</span>
+        <span class="logo__text">ANIME FESTIVAL <strong>BH</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <ul class="nav__list" id="navList"><!-- gerado pelo JS --></ul>
+        <a href="https://www.afloja.com.br/" target="_blank" rel="noopener" class="btn btn--primary nav__cta">Comprar ingresso</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="overlay" id="overlay"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="orb orb--1"></span><span class="orb orb--2"></span><span class="orb orb--3"></span>
+        <div class="hero__grid"></div>
+        <div class="sakura" id="sakura"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="badges reveal">
+          <span class="badge">61ª EDIÇÃO</span>
+          <span class="badge badge--outline">22 ANOS</span>
+        </div>
+        <h1 class="hero__title reveal">
+          <span class="hero__jp">アニメフェスティバル</span>
+          ANIME FESTIVAL <span class="glow">BH 2026</span>
+        </h1>
+        <p class="hero__subtitle reveal">O maior encontro de cultura pop japonesa de Minas Gerais: cosplay, K-pop, oficinas, games, lojas e muito mais.</p>
+
+        <div class="countdown reveal" id="countdown" aria-live="polite">
+          <div class="countdown__item"><span id="cd-days">00</span><small>dias</small></div>
+          <div class="countdown__item"><span id="cd-hours">00</span><small>horas</small></div>
+          <div class="countdown__item"><span id="cd-min">00</span><small>min</small></div>
+          <div class="countdown__item"><span id="cd-sec">00</span><small>seg</small></div>
+        </div>
+        <p class="countdown__done" id="countdownDone" hidden></p>
+
+        <div class="hero__actions reveal">
+          <a href="https://www.afloja.com.br/" target="_blank" rel="noopener" class="btn btn--primary btn--lg">🎟️ Ingressos à venda</a>
+          <a href="https://www.animefestival.com.br/2016/index.php/programacao" target="_blank" rel="noopener" class="btn btn--ghost btn--lg">Ver programação</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFO RÁPIDA -->
+    <section class="quick container">
+      <article class="quick__card reveal">
+        <div class="quick__icon">📅</div>
+        <h3>Data</h3>
+        <p><strong>24 de outubro de 2026</strong><br>Sábado</p>
+        <p class="warning">⚠️ Não haverá evento no domingo!</p>
+      </article>
+      <article class="quick__card reveal">
+        <div class="quick__icon">⏰</div>
+        <h3>Horário</h3>
+        <p><strong>12h às 18h</strong></p>
+        <a href="https://www.animefestival.com.br/2016/index.php/programacao" target="_blank" rel="noopener" class="link-arrow">Programação completa</a>
+      </article>
+      <article class="quick__card reveal">
+        <div class="quick__icon">📍</div>
+        <h3>Local</h3>
+        <p><strong>Minascentro</strong><br>Rua dos Guajajaras, 1022 – Centro<br>Belo Horizonte / MG</p>
+        <a href="#local" class="link-arrow">Como chegar</a>
+      </article>
+      <article class="quick__card quick__card--accent reveal">
+        <div class="quick__icon">🎟️</div>
+        <h3>Ingressos</h3>
+        <p>À venda pelo site oficial de vendas.</p>
+        <a href="https://www.afloja.com.br/" target="_blank" rel="noopener" class="btn btn--light">Comprar agora</a>
+      </article>
+    </section>
+
+    <!-- SEÇÕES DE LINKS (geradas pelo JS) -->
+    <div id="sections"></div>
+
+    <!-- LOCAL -->
+    <section class="section" id="local">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker">場所 · LOCAL</span>
+          <h2 class="section__title">Como chegar</h2>
+        </header>
+        <div class="location reveal">
+          <div class="location__info">
+            <h3>Minascentro</h3>
+            <p>Rua dos Guajajaras, 1022 – Centro<br>Belo Horizonte / MG</p>
+            <ul class="location__list">
+              <li>📅 24 de outubro de 2026 (sábado)</li>
+              <li>⏰ Das 12h às 18h</li>
+              <li>🚫 Não haverá evento no domingo</li>
+            </ul>
+            <div class="location__actions">
+              <a class="btn btn--primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Minascentro+Rua+dos+Guajajaras+1022+Belo+Horizonte">Abrir no Google Maps</a>
+              <a class="btn btn--ghost" target="_blank" rel="noopener" href="https://www.animefestival.com.br/2016/index.php/edicao-2020/endereco">Mais detalhes</a>
+            </div>
+          </div>
+          <div class="location__map">
+            <iframe title="Mapa do Minascentro" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Minascentro%2C%20Rua%20dos%20Guajajaras%2C%201022%2C%20Belo%20Horizonte&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container cta__inner reveal">
+        <h2>Garanta seu lugar no Anime Festival BH 2026!</h2>
+        <p>Ingressos à venda pelo site oficial. Confira a <a href="https://www.animefestival.com.br/2016/index.php/sobre-o-evento/lei-meia-entrada" target="_blank" rel="noopener">lei da meia-entrada</a>.</p>
+        <a href="https://www.afloja.com.br/" target="_blank" rel="noopener" class="btn btn--light btn--lg">Comprar ingresso</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#inicio" class="logo">
+          <span class="logo__mark">AF</span>
+          <span class="logo__text">ANIME FESTIVAL <strong>BH</strong></span>
+        </a>
+        <p class="footer__text">61ª edição · 22 anos<br>24/10/2026 · 12h às 18h · Minascentro<br>Rua dos Guajajaras, 1022 – Centro – BH/MG</p>
+      </div>
+      <div class="footer__links">
+        <a href="https://www.animefestival.com.br/2016/index.php/contato" target="_blank" rel="noopener">Contato</a>
+        <a href="https://www.animefestival.com.br/2016/index.php/sobre-o-evento/perguntas-frequentes" target="_blank" rel="noopener">Perguntas frequentes</a>
+        <a href="https://www.animefestival.com.br/2016/index.php/sobre-o-evento/normas-do-evento" target="_blank" rel="noopener">Normas do evento</a>
+        <a href="https://www.animefestival.com.br/2016/index.php/sobre-o-evento/trabalhe-conosco" target="_blank" rel="noopener">Trabalhe conosco</a>
+      </div>
+    </div>
+    <p class="footer__copy">© <span id="year"></span> Anime Festival BH. Todos os direitos reservados.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Voltar ao topo">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
